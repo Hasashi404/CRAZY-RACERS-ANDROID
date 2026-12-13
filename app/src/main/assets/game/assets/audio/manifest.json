@@ -1,0 +1,50 @@
+{
+ "sfx": {
+  "eng_lo": "sfx/eng_lo.wav",
+  "eng_mid": "sfx/eng_mid.wav",
+  "eng_hi": "sfx/eng_hi.wav",
+  "skid_loop": "sfx/skid_loop.wav",
+  "brake_loop": "sfx/brake_loop.wav",
+  "nitro_loop": "sfx/nitro_loop.wav",
+  "nitro_start": "sfx/nitro_start.wav",
+  "crash_1": "sfx/crash_1.wav",
+  "crash_2": "sfx/crash_2.wav",
+  "hit_1": "sfx/hit_1.wav",
+  "hit_2": "sfx/hit_2.wav",
+  "pickup": "sfx/pickup.wav",
+  "finish": "sfx/finish.wav",
+  "pass_1": "sfx/pass_1.wav",
+  "pass_2": "sfx/pass_2.wav",
+  "pass_3": "sfx/pass_3.wav",
+  "shift": "sfx/shift.wav",
+  "cd_beep": "sfx/cd_beep.wav",
+  "cd_go": "sfx/cd_go.wav"
+ },
+ "music": {
+  "menu": {
+   "file": "music/m_menu.mp3",
+   "artist": "Jordan Schor",
+   "title": "Cosmic (feat. Nathan Brumley)"
+  },
+  "costeira": {
+   "file": "music/m_costeira.mp3",
+   "artist": "Elektronomia",
+   "title": "Summersong 2018"
+  },
+  "porto": {
+   "file": "music/m_porto.mp3",
+   "artist": "Unknown Brain",
+   "title": "Say Goodbye (ft. Marvin Divine)"
+  },
+  "anel": {
+   "file": "music/m_anel.mp3",
+   "artist": "Egzod",
+   "title": "Rise Up (ft. Veronica Bravo & M.I.M.E)"
+  },
+  "results": {
+   "file": "music/m_results.mp3",
+   "artist": "Lost Sky",
+   "title": "Where We Started (feat. Jex)"
+  }
+ }
+}

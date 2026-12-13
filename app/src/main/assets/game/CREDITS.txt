@@ -1,0 +1,64 @@
+CRAZY RACERS — DEMO v0.1
+Um jogo da Maladi Studios
+
+================ CARROS (Sketchfab · CC BY 4.0) ================
+  “Tokii Abyss GT.7 V12” — Nyx421 (https://sketchfab.com/fiendishfarlander76)
+  Fonte: https://sketchfab.com/3d-models/tokii-abyss-gt7-v12-c399568541104e0e903cf138b1e24908
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: orientação, escala, texturas reduzidas, peças ocultas removidas, cor da pintura alterável
+
+  “Fictional supercar - V12 Goblin” — ollitei (https://sketchfab.com/ollitei)
+  Fonte: https://sketchfab.com/3d-models/fictional-supercar-v12-goblin-0a20e49ad5774d778567cb5c3f345786
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: orientação, escala, texturas reduzidas, peças ocultas removidas, cor da pintura alterável
+
+  “Groundeffect A.K.I.O” — WalkerVisual (https://sketchfab.com/F-ZeroRacer99)
+  Fonte: https://sketchfab.com/3d-models/groundeffect-akio-0b557e5785f54f49b8ec619333073721
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: orientação, escala, texturas reduzidas, peças ocultas removidas, cor da pintura alterável
+
+  “2020 | K.S. Hero Edition Volvo Polestar 1” — kevin (ケビン) (https://sketchfab.com/sohyalebret)
+  Fonte: https://sketchfab.com/3d-models/2020-ks-hero-edition-volvo-polestar-1-0ff8d585ee2f47318e298316d3426cd7
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: orientação, escala, texturas reduzidas, peças ocultas removidas, cor da pintura alterável
+
+  “Speed Racer's Mach 6” — Mectreno (https://sketchfab.com/Mectren0)
+  Fonte: https://sketchfab.com/3d-models/speed-racers-mach-6-6ccd121b211540a4928cc6a121ebad98
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: orientação, escala, texturas reduzidas, peças ocultas removidas, cor da pintura alterável
+
+================ EDIFÍCIOS (Sketchfab · CC BY 4.0) ================
+  “Buildings” — Elbolillo (https://sketchfab.com/Elbolilloduro)
+  Fonte: https://sketchfab.com/3d-models/buildings-53fdd165f327434e9a88873253f710a5
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: escala e posicionamento
+
+  “CCity Building Set 1” — Neberkenezer (https://sketchfab.com/neberkenezer)
+  Fonte: https://sketchfab.com/3d-models/ccity-building-set-1-a2d5c7bfcc2148fb8994864c43dfcc97
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: escala e posicionamento
+
+  “Asia Building” — Solarliu (https://sketchfab.com/jacky15621419)
+  Fonte: https://sketchfab.com/3d-models/asia-building-a3f45195b01f48ff9f687d3ceac52b82
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: escala e posicionamento
+
+  “Chicago buildings” — 99.Miles (https://sketchfab.com/Mazen220)
+  Fonte: https://sketchfab.com/3d-models/chicago-buildings-950b3d8a998c41ecb06e6ba85da3e1f6
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: escala e posicionamento
+
+  “New York Buildings” — sumitmangela (https://sketchfab.com/sumitmangela)
+  Fonte: https://sketchfab.com/3d-models/new-york-buildings-e7922fe0f7b14ed786f84529f9217dac
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: escala e posicionamento
+
+  “school building” — swjeta (https://sketchfab.com/swjeta)
+  Fonte: https://sketchfab.com/3d-models/school-building-d34ac09a3ca544df999485c4b311abcc
+  Licença: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/) · Modificado: escala e posicionamento
+
+================ MÚSICA ================
+Music provided by NoCopyrightSounds (NCS).
+  Jordan Schor — Cosmic (feat. Nathan Brumley)
+  Elektronomia — Summersong 2018
+  Unknown Brain — Say Goodbye (ft. Marvin Divine)
+  Egzod — Rise Up (ft. Veronica Bravo & M.I.M.E)
+  Lost Sky — Where We Started (feat. Jex)
+[ANTES DE PUBLICAR: confirmar a licença da NCS para uso em jogos — ver ASSETS_MANIFEST.md]
+
+================ EFEITOS SONOROS ================
+[ANTES DE PUBLICAR: documentar a origem e a licença de cada efeito — ver ASSETS_MANIFEST.md]
+Sons de reserva (zap, vento e motor sintético): gerados no próprio jogo.
+
+================ SOFTWARE ================
+three.js (licença MIT) — https://threejs.org
