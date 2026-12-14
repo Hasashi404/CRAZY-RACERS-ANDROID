@@ -1,4 +1,6 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application'
+}
 
 android {
     namespace 'com.maladistudios.crazyracers'
@@ -8,14 +10,18 @@ android {
         applicationId 'com.maladistudios.crazyracersdemo'
         minSdk 23
         targetSdk 35
-        versionCode 1
-        versionName '0.1-demo'
+        versionCode 2
+        versionName '0.2-demo'
     }
 
     buildTypes {
         release {
             minifyEnabled false
         }
-        debug { }
+        debug {}
     }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
 }
